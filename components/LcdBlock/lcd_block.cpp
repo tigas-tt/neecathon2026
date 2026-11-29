@@ -1,3 +1,7 @@
+#include <driver/gpio.h>
+#include "esp_err.h"
+#include "esp_log.h"
+
 #include "lcd_block.hpp"
 
 Lcd::Lcd() {
@@ -29,7 +33,7 @@ void Lcd::lcd_clear() {
 
 void Lcd::lcd_write(const std::string& text) {
     hd44780_puts(&this->lcd, text.c_str());
-    vTaskDelay(pdMS_TO_TICKS(2000));
+    vTaskDelay(pdMS_TO_TICKS(1000));
     if (text.size() > 16) {
         for (std::size_t i = 0; i < text.size() - 16; ++i) {
             hd44780_scroll_left(&this->lcd);

@@ -4,14 +4,11 @@
 #include <atomic>
 #include <cstdint>
 #include <string>
-#include <vector>
 
 #include "esp_event.h"
 #include "esp_timer.h"
 #include "freertos/FreeRTOS.h"
-#include "freertos/semphr.h"
 
-#include <driver/gpio.h>
 #include <hd44780.h>
 
 class Lcd {
