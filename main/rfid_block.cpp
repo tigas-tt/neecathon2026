@@ -29,7 +29,7 @@ Rfid::Rfid() {
         .dev_config = {
             .spics_io_num = GPIO_NUM_5,
         },
-        .rst_io_num = GPIO_NUM_4,
+        .rst_io_num = GPIO_NUM_22,
     };
 
     this->scanner_config = {};

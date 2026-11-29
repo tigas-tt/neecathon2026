@@ -1194,6 +1194,13 @@
 /home/tigas/NEECA2026/Neecathon/build/esp-idf/main/CMakeFiles/install.dir
 /home/tigas/NEECA2026/Neecathon/build/esp-idf/main/CMakeFiles/install/local.dir
 /home/tigas/NEECA2026/Neecathon/build/esp-idf/main/CMakeFiles/install/strip.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/__idf_AlarmBlock.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/edit_cache.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/rebuild_cache.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/list_install_components.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/install.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/install/local.dir
+/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/CMakeFiles/install/strip.dir
 /home/tigas/NEECA2026/Neecathon/build/esp-idf/LcdBlock/CMakeFiles/__idf_LcdBlock.dir
 /home/tigas/NEECA2026/Neecathon/build/esp-idf/LcdBlock/CMakeFiles/edit_cache.dir
 /home/tigas/NEECA2026/Neecathon/build/esp-idf/LcdBlock/CMakeFiles/rebuild_cache.dir

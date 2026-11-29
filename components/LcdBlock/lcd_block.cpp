@@ -28,13 +28,14 @@ void Lcd::lcd_init() {
 
 void Lcd::lcd_clear() {
     hd44780_clear(&this->lcd);
+    vTaskDelay(pdMS_TO_TICKS(500));
     hd44780_gotoxy(&this->lcd, 0, 0);
 }
 
 void Lcd::lcd_write(const std::string& text) {
     hd44780_puts(&this->lcd, text.c_str());
-    vTaskDelay(pdMS_TO_TICKS(1000));
     if (text.size() > 16) {
+        vTaskDelay(pdMS_TO_TICKS(1000));
         for (std::size_t i = 0; i < text.size() - 16; ++i) {
             hd44780_scroll_left(&this->lcd);
             vTaskDelay(pdMS_TO_TICKS(1000));
