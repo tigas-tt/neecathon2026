@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

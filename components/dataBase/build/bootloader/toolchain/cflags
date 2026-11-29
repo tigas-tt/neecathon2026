@@ -1,0 +1,7 @@
+"-specs=/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/bootloader/specs/picolibc.specs"
+-D__PICOLIBC_ERRNO_FUNCTION=__errno
+-Wno-frame-address
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
