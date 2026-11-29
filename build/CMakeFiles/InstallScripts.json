@@ -172,7 +172,10 @@
 		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/abobija__rc522/cmake_install.cmake",
 		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/esp-idf-lib__esp_idf_lib_helpers/cmake_install.cmake",
 		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/esp-idf-lib__hd44780/cmake_install.cmake",
-		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/main/cmake_install.cmake"
+		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/main/cmake_install.cmake",
+		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/AlarmBlock/cmake_install.cmake",
+		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/LcdBlock/cmake_install.cmake",
+		"/home/tigas/NEECA2026/Neecathon/build/esp-idf/dataBase/cmake_install.cmake"
 	],
 	"Parallel" : false
 }
