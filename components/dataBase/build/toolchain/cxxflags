@@ -1,8 +1,0 @@
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
-"-specs=/home/wonebone/Documents/NEECATHON26/neecathon2026/dataBase/build/specs/picolibc.specs"
--D__PICOLIBC_ERRNO_FUNCTION=__errno
--fno-rtti
