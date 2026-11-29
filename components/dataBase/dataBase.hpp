@@ -2,6 +2,7 @@
 
 #include <string>
 #include <unordered_map>
+#include "esp_log.h"
 
 class Item {
 public:
@@ -17,6 +18,7 @@ class Database {
 public:
     // Returns false if the user already exists.
     bool add_user(const std::string& user) {
+		ESP_LOGI("DB", "adding user %s", user.c_str());
         return users_.try_emplace(user).second;
     }
 
@@ -27,6 +29,7 @@ public:
             return false;
         }
 
+		ESP_LOGI("DB", "user %s found, adding item %s", user.c_str(), item.c_str());
         return user_it->second.try_emplace(item).second;
     }
 
